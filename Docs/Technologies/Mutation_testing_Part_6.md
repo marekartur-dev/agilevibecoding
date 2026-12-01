@@ -804,7 +804,7 @@ This is a **test-selection false negative**.
 
 ## The complete process
 
-**D ─→ selection ─→ T ─→ Pₙ,Pₙ₊₁ ─→ Bₙ,Bₙ₊₁ ─→ oracle ─→ R̂(T)**
+**D → selection ─→ T → Pₙ,Pₙ₊₁ → Bₙ,Bₙ₊₁ → oracle → R̂(T)**
 
 or graphically:
 
