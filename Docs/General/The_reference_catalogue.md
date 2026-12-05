@@ -93,6 +93,9 @@
 - [Mutation Testing – Part 6: Test-Oracle Problem](https://lnkd.in/eXY83GvR)
 - [Mutation Testing – Part 7: Regression Analysis Model, RAM](https://lnkd.in/eqYbDMbs)
 
+## Application Migration
+- [Application Migration - Part 1: Migrating a legacy .NET Framework WinForms application to modern .NET and Blazor](https://www.linkedin.com/pulse/application-migration-part-1-migrating-legacy-net-framework-kubis-ht8se/)
+
 ## AI-driven engineering
 - [AI-assistant programming](https://www.linkedin.com/pulse/ai-assistant-programming-marek-kubis-36yce/)
 - [Needle-in-a-haystack](https://www.linkedin.com/pulse/needle-in-a-haystack-marek-kubis-8cyde/)
