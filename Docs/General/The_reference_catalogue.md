@@ -95,6 +95,8 @@
 
 ## Application Migration
 - [Application Migration - Part 1: Migrating a legacy .NET Framework WinForms application to modern .NET and Blazor](https://www.linkedin.com/pulse/application-migration-part-1-migrating-legacy-net-framework-kubis-ht8se/)
+- [Application Migration - Part 2: AI-assisted migration – is it worth it?](https://www.linkedin.com/pulse/application-migration-part-2-ai-assisted-worth-marek-kubis-7g0ae/)
+- [Application Migration - Part 3: Controlled Software Modernisation](https://www.linkedin.com/pulse/application-migration-part-3-controlled-software-marek-kubis-qtqqe/)
 
 ## AI-driven engineering
 - [AI-assistant programming](https://www.linkedin.com/pulse/ai-assistant-programming-marek-kubis-36yce/)
