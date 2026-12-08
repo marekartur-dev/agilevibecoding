@@ -25,9 +25,6 @@ Let's focus on three complementary engineering dimensions:
 
 > [!IMPORTANT]
 > Successful migration is not the same as production readiness. 
-> Functional equivalence demonstrates that an application preserves its intended behaviour. 
-> Security verification establishes that it protects its users and data. 
-> Operational verification establishes that it can be deployed, monitored, maintained and recovered safely.
 
 ## 1. Introduction
 
