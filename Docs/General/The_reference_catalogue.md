@@ -92,6 +92,7 @@
 - [Mutation Testing – Part 5: Mutation Testing as an Oracle in Regression Testing](https://lnkd.in/eEgF5pfn)
 - [Mutation Testing – Part 6: Test-Oracle Problem](https://lnkd.in/eXY83GvR)
 - [Mutation Testing – Part 7: Regression Analysis Model, RAM](https://lnkd.in/eqYbDMbs)
+- [Mutation Testing – Part 8: A Formal Model for Behavioural Regression Analysis Between Software Versions](https://www.linkedin.com/pulse/mutation-testing-part-8-formal-model-behavioural-regression-kubis-d4ite/)
 
 ## Application Migration
 - [Application Migration - Part 1: Migrating a legacy .NET Framework WinForms application to modern .NET and Blazor](https://www.linkedin.com/pulse/application-migration-part-1-migrating-legacy-net-framework-kubis-ht8se/)
