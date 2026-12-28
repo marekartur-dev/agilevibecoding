@@ -120,6 +120,9 @@
 - [Down the rabbit holes of AI-based software development process](https://www.linkedin.com/pulse/down-rabbit-holes-ai-based-software-development-process-marek-kubis-fsyue/)
 - [The Secrets of Feedback Loops](https://www.linkedin.com/pulse/secrets-feedback-loops-marek-kubis-yythe/)
 
+## KDSE
+- [Knowledge-Driven Software Engineering (KDSE) - Part 1: A Unified Engineering Methodology](https://www.linkedin.com/pulse/knowledge-driven-software-engineering-kdse-part-1-unified-kubis-9icee/)
+- [Knowledge-Driven Software Engineering (KDSE) - Part 2: OKF as the Canonical Engineering Knowledge Model](https://www.linkedin.com/pulse/knowledge-driven-software-engineering-kdse-part-2-okf-marek-kubis-l6ooe/)
 
 ## Agile Vibe Coding
 - [Everyone will be vibe coders](https://www.linkedin.com/pulse/everyone-vibe-coders-marek-kubis-tlgze/)
