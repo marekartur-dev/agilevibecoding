@@ -123,7 +123,8 @@
 ## KDSE
 - [Knowledge-Driven Software Engineering (KDSE) - Part 1: A Unified Engineering Methodology](https://www.linkedin.com/pulse/knowledge-driven-software-engineering-kdse-part-1-unified-kubis-9icee/)
 - [Knowledge-Driven Software Engineering (KDSE) - Part 2: OKF as the Canonical Engineering Knowledge Model](https://www.linkedin.com/pulse/knowledge-driven-software-engineering-kdse-part-2-okf-marek-kubis-l6ooe/)
-
+- [Knowledge-Driven Software Engineering (KDSE) - Part 3: Part 3: Git-Centric Engineering: Beyond Source Code Version Control](https://www.linkedin.com/pulse/knowledge-driven-software-engineering-kdse-part-3-beyond-kubis-0ep0e/)
+- 
 ## Agile Vibe Coding
 - [Everyone will be vibe coders](https://www.linkedin.com/pulse/everyone-vibe-coders-marek-kubis-tlgze/)
 - [Agile Vibe Coding positioning and if this works, what changes?](https://www.linkedin.com/pulse/agile-vibe-coding-positioning-works-what-changes-marek-kubis-r4ate/)

@@ -73,7 +73,7 @@ Part 2 introduced OKF as the canonical engineering knowledge model within KDSE.
 
 Git and KDSE OKF have complementary responsibilities:
 
-- **KDSE OKF** provides a structured representation of engineering knowledge and the relationships between its entities.
+- **OKF** provides a structured representation of engineering knowledge and the relationships between its entities.
 - **Git** maintains the version history and evolution of the corresponding engineering artefacts.
 - **KDSE** brings these capabilities together within a coherent engineering methodology.
 
@@ -135,7 +135,7 @@ It may span multiple commits and Pull Requests, and may refer to artefacts maint
 
 ## ECS Definition Within an Agile Process
 
-An important practical consideration is that an ECS does not necessarily have to be completely defined before development starts.
+An important practical consideration is that an **ECS does not necessarily have to be completely defined before development starts**.
 
 In an Agile environment, the understanding of a change often develops incrementally. 
 Initial requirements may be refined, technical constraints may become apparent during implementation, 
@@ -176,13 +176,15 @@ The ECS should retain its history as the change evolves. Changes to scope, requi
 rather than silently replacing the original understanding of the change.
 
 > Evolution of an ECS should not remove the distinction between refinement of the original change and the introduction of additional scope. 
+
 > Related work may be incorporated where it remains within the original engineering objective. 
 > Materially different changes should be separately identifiable and linked where necessary. 
+
 > This preserves the integrity of the engineering history and prevents an ECS from becoming an unbounded collection of unrelated modifications.
 
 This is especially relevant to iterative development, where scope can expand gradually and sometimes unintentionally.
-
 Its lifecycle may include states such as:
+
 - Proposed
 - In Progress
 - Under Review
@@ -193,6 +195,7 @@ Its lifecycle may include states such as:
 
 > [!WARNING]
 > States like ___Accepted___, ___Implemented___ and __Verified__ should not automatically be treated as interchangeable states. 
+>
 > A change may be implemented but not yet verified, or verified but awaiting an organisational acceptance decision.
 
 The exact state model should be defined by the engineering organisation and should reflect its development and governance practices.
@@ -204,7 +207,7 @@ alongside specific projects aimed at formalising the ECS within the KDSE framewo
 
 # Pull Requests as Engineering Change Reviews
 
-Pull Requests (PRs) are widely used in collaborative software development to propose changes to a shared codebase.
+**Pull Requests (PRs)** are widely used in collaborative software development to propose changes to a shared codebase.
 
 Within KDSE, their role can be extended beyond conventional source-code review. 
 A PR can provide a practical review point for the engineering changes associated with an ECS.
